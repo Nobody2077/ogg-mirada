@@ -1,0 +1,10 @@
+# Privado
+NOTAS_PRIVADAS.md
+# Video de otra persona y retratos pesados
+referencia/*.mp4
+referencia/ogg_*.png
+referencia/hoja.jpg
+# Se regeneran
+video/sonido.wav
+__pycache__/
+node_modules/

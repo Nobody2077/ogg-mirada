@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ogg te está mirando · Clan Goblin</title>
+<meta name="description" content="Ogg, el protagonista de Clan Goblin, sigue tu cursor con la mirada.">
+<meta property="og:title" content="Ogg te está mirando · Clan Goblin"><meta property="og:description" content="Mueve el mouse: Ogg te sigue con la mirada."><meta property="og:image" content="https://nobody2077.github.io/ogg-mirada/img/compartir.jpg">
+<link rel="icon" href="favicon.svg"><link rel="preload" href="fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/ogg.css">
+</head>
+<body data-hora="atardecer">
+<main>
+  <div class="astro" aria-hidden="true"></div>
+  <h1><span class="clan">CLAN</span> <span class="goblin">GOBLIN</span></h1>
+  <div class="escena"><img src="img/ogg-frente.webp" alt="Ogg, un goblin verde de ojos ámbar, trenza y collar de dientes" width="1344" height="756"><canvas id="ogg" aria-hidden="true"></canvas></div>
+  <section class="izq">
+    <p class="voz" id="voz" aria-live="polite">Soy Ogg. Perdí a mi clan y estoy levantando uno nuevo.</p>
+    <div class="horas" role="group" aria-label="Hora del día">
+      <button data-h="manana" aria-pressed="false">Mañana</button><button data-h="atardecer" aria-pressed="true">Atardecer</button><button data-h="noche" aria-pressed="false">Noche</button>
+    </div>
+  </section>
+  <section class="der" aria-label="Fotos del juego">
+    <button class="foto" id="foto" aria-label="Ver la siguiente foto"><img id="fimg" src="img/aldea.webp" alt="La aldea de chozas al atardecer" width="640" height="512"><span id="fpie">La aldea</span></button>
+  </section>
+  <a class="autor" href="https://github.com/Nobody2077" rel="noopener">Un juego de Nobody2077</a>
+</main>
+<script type="module" src="js/ogg.js"></script>
+</body>
+</html>
